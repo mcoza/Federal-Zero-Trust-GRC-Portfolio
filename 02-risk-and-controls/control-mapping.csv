@@ -15,3 +15,6 @@
 "R-005","Unvalidated backup and restore","CP-9 System Backup","Backups run successfully and are protected.","Backup job logs, retention settings, backup success or failure reports","SysAdmin Team"
 "R-005","Unvalidated backup and restore","CP-9(2) Test Restoration Using Sampling","Selected backups can be restored during scheduled testing.","Restore test report, restored sample details, validation notes","SysAdmin Team"
 "R-005","Unvalidated backup and restore","CP-10 System Recovery and Reconstitution","Recovery procedures are documented and usable when systems need to be restored.","Recovery procedure, recovery test records, validation notes","SysAdmin Team"
+"R-001","Excessive user access","AC-6(7) Review of User Privileges","Quarterly review establishes continued need","Review records, approvals, access export","IAM Team"
+"R-003","Remote access and boundary exposure","RA-5 Vulnerability Monitoring and Scanning","Gateway findings reviewed and assigned","Scan, inventory, disposition","Network Team"
+"R-003","Remote access and boundary exposure","SI-2 Flaw Remediation","Confirmed gateway fixes tracked and verified","Change approval, patch, rescan","Network Team"

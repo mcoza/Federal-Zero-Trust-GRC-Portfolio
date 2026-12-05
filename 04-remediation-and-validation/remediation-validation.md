@@ -52,3 +52,8 @@ Closure is supported by:
 ## What this closes
 
 This closes the two exceptions from the original review. It does not prove that every part of AC-6 is working across the entire environment, which is why the broader R-001 risk remains open.
+
+
+## Other scoped validations
+
+Access retest date 2026-09-08; CHG-101 synthetic. POAM-004 closed 2026-10-31 after four-source retest and October review; POAM-005 closed 2026-11-12 after payroll sample met objectives. 002/003/006 open. See [domain assessments](../03-assessment-and-evidence/domain-assessments.md) and [source records](../03-assessment-and-evidence/source-evidence.md).

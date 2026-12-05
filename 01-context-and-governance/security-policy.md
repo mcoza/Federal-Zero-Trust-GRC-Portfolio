@@ -7,7 +7,7 @@
 | Document | Security Policy |
 | Project | Federal Zero Trust GRC Portfolio |
 | Author | Mark C. |
-| Version | 1.0 |
+| Version | 1.1 |
 | Policy Owner | System Security Officer (SSO) |
 | Approval Authority | System Owner |
 | Effective Date | 2026-08-25 |
@@ -45,7 +45,7 @@ Access to systems and data must be based on documented job role requirements. Us
 
 ### Access reviews
 
-User and privileged access must be reviewed on a scheduled basis and after significant role changes. Access that is no longer required must be removed or modified.
+User and privileged access must be reviewed quarterly and after significant role changes. Access that is no longer required must be removed or modified.
 
 ### Privileged access
 
@@ -65,11 +65,11 @@ Remote access must use approved authentication methods, be limited to authorized
 
 ### Logging and monitoring
 
-Authentication events, privileged activity, firewall activity, endpoint events, and administrative actions must be logged when technically feasible. Required log sources must be reviewed through the SIEM or another documented monitoring process.
+Authentication events, privileged activity, firewall activity, endpoint events, and administrative actions must be logged when technically feasible. Required log sources must be reviewed monthly through the SIEM or another documented monitoring process.
 
 ### Backup and restore validation
 
-Backups must be monitored and restore procedures must be tested on a scheduled basis. Restore test results must be documented and retained as evidence.
+Backups must be monitored and restore procedures must be tested quarterly. Restore test results must be documented and retained as evidence.
 
 ## Exceptions
 
@@ -93,3 +93,8 @@ Evidence may include user access reports, role matrices, access approval records
 The SSO tracks findings, remediation, and evidence status. The System Owner remains accountable for the system-level risks and treatment decisions. Where assessment or retesting is required, the Control Assessor reviews the evidence and documents the assessment conclusion.
 
 This policy should be reviewed annually or after major changes to identity systems, network architecture, remote access methods, logging coverage, or backup and recovery processes.
+
+
+## Configuration and vulnerability review
+
+Review configurations after change and vulnerability findings monthly. Confirmed high findings should be addressed within 30 days or documented approved exception; scenario-specific requirements.

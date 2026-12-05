@@ -80,3 +80,8 @@ Fix completed
 ```
 
 Closure applies to the issue being tracked. It does not automatically close the larger risk or establish an acceptable residual risk.
+
+
+## Operational reporting
+
+As-of date 2026-11-30. Preserve original target dates, milestone dates, actual closure and approved revised date. Open items past target are overdue; request owner explanation, approved revised schedule and escalate to SSO/System Owner. Proposed changes are not approved. Original scenario conditions were refined by assessments; see [SAR](../05-authorization/assessment-report.md). Empty closure evidence on open items does not mean no assessment evidence.

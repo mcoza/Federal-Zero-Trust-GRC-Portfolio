@@ -4,7 +4,7 @@
 
 This project follows a fictional civilian federal environment with internal users, privileged administrators, remote users, business applications, application servers, file shares, logging systems, backup systems, network infrastructure, and segmented network zones.
 
-I kept the scope to five security problems so I could follow each one from risk to control, evidence, remediation, and status without turning the repo into a full federal authorization package.
+I kept the scope to five security problems so I could follow each one from risk to control, evidence, remediation, and status without turning the repo into a full federal authorization package. Scoped federal lifecycle artifacts now cover categorization, baseline, implementation, assessment, authorization readiness and monitoring. All evidence is synthetic.
 
 The [System Context](system-context.md) shows how those users, systems, boundaries, logging paths, and recovery components fit together around the five risks.
 
@@ -63,3 +63,6 @@ I only use the parts of the Zero Trust models that connect to the work in this r
 | Remediation and Validation | POA&M process, tracker, retest evidence, and closure validation |
 
 The point is traceability. If I start with one of the five risks, I should be able to follow it into ownership, controls, evidence, assessment results, remediation, and current status without guessing how the pieces connect.
+
+
+[Categorization](system-categorization.md), [baseline](../02-risk-and-controls/baseline-selection.md), [SSP](../05-authorization/system-security-plan.md), [SAR](../05-authorization/assessment-report.md), [monitoring](../06-continuous-monitoring/monitoring.md).

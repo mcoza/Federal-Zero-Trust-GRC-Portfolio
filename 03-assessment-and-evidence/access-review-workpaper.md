@@ -11,6 +11,8 @@ This workpaper documents how I tested the scoped R-001 access condition behind t
 | Control | AC-6 Least Privilege |
 | Assessment role in scenario | Control Assessor |
 | Assessment method | Examine |
+| Date | 2026-08-25 |
+| Evidence | S-01–04 synthetic |
 | Population | 12 user accounts |
 | Accounts tested | 12 |
 | Coverage | 100% of the available population |
@@ -34,6 +36,8 @@ This workpaper evaluates that specific least-privilege condition. It does not ex
 
 ## Evidence used
 
+[Source evidence](source-evidence.md) provides separate role baseline, roster, permissions export and exception register. Join roster to roles, match permissions by account ID, reconcile 12 unique active users and 12 export rows; expired U-008 exception is not active. The existing CSV is a derived worksheet. Scoped AC-6 determination question: is authorized access necessary for tasks permitted without excess privileges? AC-6(7) recurring review is relevant but not established.
+
 | Evidence | Use in the test |
 |---|---|
 | [Access Review Data](access-review.csv) | Population and account-level approved versus observed access |
@@ -56,7 +60,7 @@ This removes sampling uncertainty for the dataset being reviewed. It does not ma
 
 ## Test procedure
 
-1. Confirm the population in `access-review.csv` contains 12 accounts.
+1. Reconcile S-02 and S-03 by account ID and confirm 12 matched unique accounts; join role baseline S-01; check S-04 exceptions.
 2. For each account, identify the role and approved access.
 3. Compare `Observed Access` with `Approved Access`.
 4. Record a pass when observed access stays within the approved baseline.

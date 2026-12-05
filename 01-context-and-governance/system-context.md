@@ -82,3 +82,8 @@ The context view also shows why the Zero Trust references are relevant without r
 - **Governance:** risk ownership, policy, evidence, remediation, and validation
 
 The [Project Overview](project-overview.md) explains the scenario and frameworks. The [Risk Register](../02-risk-and-controls/risk-register.csv) contains the five risk statements and treatments.
+
+
+## Authorization boundary
+
+See [categorization](system-categorization.md) for defined boundary, shared services and information types. The logical view is not a device inventory or proof of deployed configuration.
