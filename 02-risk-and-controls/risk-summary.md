@@ -1,36 +1,15 @@
 # Analyst Risk Summary
 
-This file explains the reasoning behind the risk picture: why the risks are ranked as they are, what the completed assessment actually supports, and what evidence is still missing. For the current management status, ownership, and priorities, see the [Executive Risk View](executive-risk-view.md).
+FAS-01 | 2026-11-30 | Fictional
 
-## Why the risks rank where they do
+Initial R-001/002/003 score 20: excess access and boundary weaknesses expand compromise impact. R-004 scores 15: missing events delay detection. R-005 scores 12: recovery uncertainty disrupts administrative operations; impact 4 reflects mission assumptions, not lesser importance of availability. See [risk scoring](risk-scoring.md) and [register](risk-register.csv).
 
-The five risks are ranked by likelihood and impact using the project scoring model. The three highest-ranked risks are excessive user access, weak privileged access governance, and insufficient network segmentation because each can expand what an attacker or misused account can reach or change.
+| Risk | Established | Not established |
+|---|---|---|
+| R-001 | 2/12 access exceptions corrected | Recurring review, broader scope |
+| R-002 | MFA bypass/stale review; approval missing | Correction and broader privilege governance |
+| R-003 | Unapproved rule and fictional gateway flaw | Runtime enforcement, other paths, remediation |
+| R-004 | Four-source retest and October review | November evidence and broader detection |
+| R-005 | Payroll sample passes 4h/10h vs 8h/24h objectives | Other systems and recurrence |
 
-R-004 is also High because missing logs can delay detection and investigation across important systems. R-005 is Moderate because failed recovery can cause serious disruption, but its expected impact is narrower than the access and segmentation risks in this scenario.
-
-I have not assigned residual risk. Most of the open conditions still need evidence that the relevant controls are implemented and working consistently.
-
-## What the completed assessment supports
-
-The R-001 access review tested all 12 accounts in the available population against their approved role access.
-
-Ten accounts stayed within the approved baseline. Two did not:
-
-- U-005, Finance Analyst, could edit payroll records
-- U-009, Support Analyst, could administer servers
-
-Those two exceptions were tracked under POAM-001, corrected, and retested successfully. The testing procedure and account-level results are documented in the [Access Review Workpaper](../03-assessment-and-evidence/access-review-workpaper.md).
-
-The retest supports closure of those two exceptions and POAM-001. It does not support closing R-001 because one corrected review does not establish that the broader access-review process is consistently effective across the environment.
-
-## What remains unproven
-
-| Risk | Evidence question that still matters |
-|---|---|
-| R-001 | Do repeated access reviews show that unnecessary access is identified and removed consistently? |
-| R-002 | Are privileged accounts approved, separated from standard use, protected with MFA, and monitored? |
-| R-003 | Do deployed firewall, ACL, VPN, and segmentation rules match approved network paths? |
-| R-004 | Are required security log sources reaching the SIEM and being reviewed? |
-| R-005 | Can selected backups actually be restored and validated? |
-
-The next useful analyst work is targeted testing of those open conditions. I would not rescore residual risk until evidence shows how the implemented controls change the underlying condition.
+All five risks remain open. POAM-001/004/005 closed only for scoped conditions. R-005 provisional scoped estimate 8 (Low), likelihood reduced after sample restore, impact unchanged. No other residual score or acceptance. [SAR](../05-authorization/assessment-report.md).

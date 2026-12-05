@@ -28,7 +28,7 @@ A control can be related to a risk without being tested.
 
 I only treat a control as assessed when I have evidence that lets me evaluate the condition I wrote for it. If the evidence is narrow, the conclusion stays narrow too.
 
-The control mapping itself is not a status tracker. The completed R-001 / AC-6 assessment is documented in the [Access Control Review](../03-assessment-and-evidence/access-control-review.md), and the follow-up retest is documented in [Remediation Validation](../04-remediation-and-validation/remediation-validation.md).
+The control mapping itself is not a status tracker. Representative workpapers across all five risks are summarized in the [SAR](../05-authorization/assessment-report.md).
 
 ## Using the most specific control that fits
 
@@ -71,3 +71,6 @@ Risk
 If I cannot explain that chain, the mapping needs more work.
 
 The file only includes controls tied directly to the five risk conditions in this project. It is not meant to be a full NIST control baseline.
+
+
+CA-7 supports continuous monitoring. [Baseline selection](baseline-selection.md) distinguishes this risk-driven subset from the proposed Moderate baseline.

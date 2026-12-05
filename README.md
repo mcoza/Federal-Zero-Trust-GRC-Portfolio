@@ -1,100 +1,33 @@
 # Federal Zero Trust GRC Portfolio
 
-**IT Risk Assessment, Control Testing, Evidence Review, and Remediation**
+**Federal RMF support · Risk assessment · Control testing · Evidence review · Remediation**
 
-This repo started as my graduate cybersecurity capstone. I rebuilt it around a fictional civilian federal environment so I could work through the GRC side of real security problems.
+This repo started as my graduate cybersecurity capstone, rebuilt around a fictional civilian federal administrative system (FAS-01). The five risks remain the organizing principle. All records are synthetic; no live scans, tests, actual agency assessment, full baseline compliance or production authorization is claimed.
 
-I use the scenario to write and prioritize risks, assign ownership, choose controls that fit, decide what evidence matters, document findings, and follow remediation through validation.
+## Snapshot — 2026-11-30
+- Five risk areas: user access, privileged access, segmentation/remote access, logging, recovery.
+- Five representative domain assessments and a supporting configuration/vulnerability review with a bounded STIG benchmark example.
+- Six corrective actions: three closed, three open and overdue.
+- Proposed Moderate categorization, baseline context, scoped SSP/SAP/SAR and two monitoring periods.
+- One provisional scoped post-treatment risk estimate; no formal acceptance.
 
-NIST SP 800-53 Rev. 5 is the main control framework. NIST SP 800-37, NIST SP 800-53A, NIST SP 1308, NIST SP 800-207, and the CISA Zero Trust Maturity Model provide supporting risk, assessment, governance, and Zero Trust context.
+## Five-minute reviewer path
+1. [Executive Risk View](02-risk-and-controls/executive-risk-view.md)
+2. [System Categorization](01-context-and-governance/system-categorization.md) and [Baseline Selection](02-risk-and-controls/baseline-selection.md)
+3. [Assessment Report](05-authorization/assessment-report.md) — results across all risk areas
+4. [Source Evidence](03-assessment-and-evidence/source-evidence.md) and [Domain Workpapers](03-assessment-and-evidence/domain-assessments.md)
+5. [POA&M](04-remediation-and-validation/remediation-tracker.csv) and [Monitoring](06-continuous-monitoring/monitoring.md)
 
-## What is in the repo
+## Explore
+| Area | Artifacts |
+|---|---|
+| Context and governance | [Overview](01-context-and-governance/project-overview.md), [Context](01-context-and-governance/system-context.md), [Categorization](01-context-and-governance/system-categorization.md), [Policy](01-context-and-governance/security-policy.md), [RACI](01-context-and-governance/responsibility-matrix.md) |
+| Risk and controls | [Register](02-risk-and-controls/risk-register.csv), [Scoring](02-risk-and-controls/risk-scoring.md), [Analyst summary](02-risk-and-controls/risk-summary.md), [Executive view](02-risk-and-controls/executive-risk-view.md), [Mapping](02-risk-and-controls/control-mapping.csv), [Notes](02-risk-and-controls/control-mapping-notes.md), [Baseline](02-risk-and-controls/baseline-selection.md) |
+| Assessment and evidence | [Evidence plan](03-assessment-and-evidence/evidence-review.csv), [Source evidence](03-assessment-and-evidence/source-evidence.md), [Access review](03-assessment-and-evidence/access-control-review.md), [Access workpaper](03-assessment-and-evidence/access-review-workpaper.md), [Derived worksheet](03-assessment-and-evidence/access-review.csv), [Other domains and technical review](03-assessment-and-evidence/domain-assessments.md) |
+| Remediation | [Process](04-remediation-and-validation/remediation-process.md), [Tracker](04-remediation-and-validation/remediation-tracker.csv), [Retest](04-remediation-and-validation/access-retest.csv), [Validation](04-remediation-and-validation/remediation-validation.md) |
+| Authorization support | [SSP](05-authorization/system-security-plan.md), [SAP](05-authorization/assessment-plan.md), [SAR and readiness](05-authorization/assessment-report.md) |
+| Monitoring | [Plan and results](06-continuous-monitoring/monitoring.md) |
 
-The project covers five risk areas:
+System context → categorization → baseline/selected controls → risk/implementation → evidence → assessment → finding → remediation → retest → reporting → authorization readiness → monitoring. Closed findings do not close broader risk or establish full control satisfaction. AO retains formal acceptance/authorization authority.
 
-- excessive user access
-- privileged access governance
-- network segmentation and remote access
-- SIEM and logging coverage
-- backup and restore validation
-
-Across those areas, the repo includes risk scoring, system context, control mapping, evidence planning, policy, responsibility assignment, remediation tracking, executive reporting, and one access-control review carried through workpaper testing, retesting, and closure.
-
-## Current snapshot
-
-- **Risks:** 5
-- **High initial risks:** 4
-- **POA&M items:** 5 (1 closed, 4 open)
-- **Evidence requirements:** 8
-- **Completed control assessments:** 1
-- **Assessment workpapers:** 1
-- **Completed remediation retests:** 1
-
-## 5-minute reviewer path
-
-If you only review a few files, use this order:
-
-1. [Executive Risk View](02-risk-and-controls/executive-risk-view.md) - management view of current risk status, ownership, and priorities
-2. [Risk Register](02-risk-and-controls/risk-register.csv) - underlying risk statements, scoring, treatment, and ownership
-3. [Analyst Risk Summary](02-risk-and-controls/risk-summary.md) - reasoning behind the rankings and what remains unproven
-4. [Access Review Workpaper](03-assessment-and-evidence/access-review-workpaper.md) - completed control testing, account-level results, and exceptions
-5. [Remediation Validation](04-remediation-and-validation/remediation-validation.md) - evidence-backed retest and closure of the scoped exceptions
-
-That path shows the project from management view to underlying risk logic, then into testing and remediation closure.
-
-## Explore the project
-
-### [01 - Context and Governance](01-context-and-governance/)
-
-Understand the scenario, system relationships, policy, and who is accountable for the work.
-
-- [Project Overview](01-context-and-governance/project-overview.md)
-- [System Context](01-context-and-governance/system-context.md)
-- [Security Policy](01-context-and-governance/security-policy.md)
-- [Responsibility Matrix](01-context-and-governance/responsibility-matrix.md)
-
-### [02 - Risk and Controls](02-risk-and-controls/)
-
-See how the five risks are prioritized, scored, assigned, and connected to NIST controls.
-
-- [Analyst Risk Summary](02-risk-and-controls/risk-summary.md)
-- [Executive Risk View](02-risk-and-controls/executive-risk-view.md)
-- [Risk Register](02-risk-and-controls/risk-register.csv)
-- [Risk Scoring](02-risk-and-controls/risk-scoring.md)
-- [Control Mapping](02-risk-and-controls/control-mapping.csv)
-- [Control Mapping Notes](02-risk-and-controls/control-mapping-notes.md)
-
-### [03 - Assessment and Evidence](03-assessment-and-evidence/)
-
-Follow the evidence plan and the completed AC-6 access review from source data through account-level testing and conclusion.
-
-- [Evidence Review](03-assessment-and-evidence/evidence-review.csv)
-- [Access Review Data](03-assessment-and-evidence/access-review.csv)
-- [Access Control Review](03-assessment-and-evidence/access-control-review.md)
-- [Access Review Workpaper](03-assessment-and-evidence/access-review-workpaper.md)
-
-### [04 - Remediation and Validation](04-remediation-and-validation/)
-
-See how issues are tracked, corrected, retested, and closed without automatically closing the broader risk.
-
-- [Remediation Process](04-remediation-and-validation/remediation-process.md)
-- [Remediation Tracker](04-remediation-and-validation/remediation-tracker.csv)
-- [Access Retest](04-remediation-and-validation/access-retest.csv)
-- [Remediation Validation](04-remediation-and-validation/remediation-validation.md)
-
-## How the pieces fit together
-
-```text
-System context
-→ risk
-→ risk owner and risk action owner
-→ control
-→ evidence
-→ assessment workpaper
-→ finding
-→ remediation
-→ retest
-→ executive reporting
-```
-
-A closed finding does not automatically close the larger risk. The risk stays open until there is enough evidence to support that decision.
+References: [SP 800-37](https://csrc.nist.gov/pubs/sp/800/37/r2/final), [FIPS 199](https://csrc.nist.gov/pubs/fips/199/final), [SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/final), [SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final), [SP 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final), SP 1308, SP 800-207 and CISA Zero Trust Maturity Model.

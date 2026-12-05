@@ -47,6 +47,13 @@ These rating bands are defined for this project. They are not NIST-required thre
 
 The score helps sort the risks. The rationale explains why the score makes sense.
 
+## Initial risk interpretation
+
+Initial scores represent current-at-baseline conditions as of 2026-08-25, not inherent risk without safeguards. Consider confidentiality, integrity, availability and mission separately; this model is not FIPS 199. R-005 impact 4 assumes a one-business-day administrative outage tolerance, not that availability matters less.
+
 ## Residual risk
 
 I would only rescore a risk after there is evidence that the treatment actually changed the condition. A planned fix or the closure of one narrow finding is not enough by itself to assign residual risk.
+
+
+Provisional scoped R-005 post-treatment estimate: likelihood 2 × impact 4 = 8 (Low) based on PAY-01 restore 2026-11-12. This is an analyst judgment limited to payroll recovery, not measured probability or broader assurance. All risks remain open; other residual estimates undetermined. No risk acceptance.

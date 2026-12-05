@@ -28,9 +28,9 @@ The `Source` field separates tested findings from conditions that are part of th
 
 That distinction keeps the tracker from implying that every open item came from a completed assessment.
 
-The `Related Controls` field shows which controls connect to the issue. It does not mean those controls were assessed.
+The `Controls` field shows which controls connect to the issue. It does not mean those controls were assessed.
 
-The `Risk Rating` field carries the current rating from the related risk register entry. It is not a separate severity score for the remediation item.
+The `Initial risk rating` field carries the current rating from the related risk register entry. It is not a separate severity score for the remediation item.
 
 ## The flow
 
@@ -47,9 +47,9 @@ The `Risk Rating` field carries the current rating from the related risk registe
 
 ## Closure requirements and evidence
 
-`Closure Requirements` describes what has to be true before an item can close.
+`Closure requirements` describes what has to be true before an item can close.
 
-`Closure Evidence` lists the evidence that actually supports a closed item. Open items leave this field blank because the evidence has not been produced or validated yet.
+`Closure evidence` lists the evidence that actually supports a closed item. Open items leave this field blank because the evidence has not been produced or validated yet.
 
 That keeps planned work separate from completed work.
 
@@ -80,3 +80,10 @@ Fix completed
 ```
 
 Closure applies to the issue being tracked. It does not automatically close the larger risk or establish an acceptable residual risk.
+
+
+## Operational reporting
+
+As-of date 2026-11-30. Preserve original target dates, milestone dates, actual closure and approved revised date. Open items past target are overdue; request owner explanation, approved revised schedule and escalate to SSO/System Owner. Proposed changes are not approved. Original scenario conditions were refined by assessments; see [SAR](../05-authorization/assessment-report.md). Empty closure evidence on open items does not mean no assessment evidence.
+
+The first five items were opened as baseline concerns on 2026-08-25; the Source field now points to the later workpaper that refined or confirmed each concern. F-005 initially represented insufficient evidence, not a proven backup failure. A baseline concern is not a confirmed finding merely because it has a tracking ID. Milestones correspond in order to the three actions in the corrective plan; dates are targets, not completion claims.

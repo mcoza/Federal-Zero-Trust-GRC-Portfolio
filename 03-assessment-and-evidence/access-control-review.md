@@ -22,7 +22,8 @@ There are only 12 accounts in the dataset, so I reviewed all 12 instead of takin
 
 ## Evidence
 
-- [Access Review Data](access-review.csv)
+- [Access Review Data](access-review.csv) (derived worksheet)
+- [Synthetic source evidence](source-evidence.md), S-01–04
 - approved access in the `Approved Access` field
 - actual access in the `Observed Access` field
 
