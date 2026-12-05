@@ -20,3 +20,7 @@ Compare Q-07/08, T-01–04 and corroborating records, 10-15. T-01 confirms exist
 This civilian exercise does not claim DISA STIG applicability. For DoD work, identify actual platform, applicable STIG release/check ID, verify the result and document exceptions in approved tooling.
 
 See [AC-6 workpaper](access-review-workpaper.md) for R-001 and [SAR](../05-authorization/assessment-report.md) for consolidated dispositions. These are representative conditions, not full control-family assessments.
+
+### Optional DoD benchmark literacy example (not part of civilian baseline)
+
+For a hypothetical domain-joined Windows Server 2022 APP-01, use the published Windows Defender Firewall with Advanced Security STIG V2R2, rule WNFWA-000001 / V-241989 / CAT II / CCI-001414 (AC-4). Synthetic record ST-01 in [source evidence](source-evidence.md) shows the domain profile enabled in the effective configuration and GPO. Disposition: Not a Finding for this one setting in the hypothetical overlay, not a full STIG assessment. If disabled, document the rule, asset, evidence and corrective owner; validate the updated effective policy before closure. In a real DoD environment obtain the currently approved release and verify applicability. [DISA V2R2 benchmark archive](https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Defender_Firewall_V2R2_STIG.zip); [published rule reference](https://www.tenable.com/audits/items/DISA_STIG_Windows_Defender_Firewall_v2r2.audit:ef772d1a1cf23d213985b7531f50d3e3).

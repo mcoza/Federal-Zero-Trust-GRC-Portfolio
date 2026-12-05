@@ -59,7 +59,7 @@ I only use the parts of the Zero Trust models that connect to the work in this r
 |---|---|
 | Context and Governance | System context, policy, governance roles, and responsibility matrix |
 | Risk and Controls | Risk analysis, scoring, register, executive view, and control mapping |
-| Assessment and Evidence | Evidence planning, source data, assessment narrative, and workpaper |
+| Assessment and Evidence | Evidence planning, source records and representative workpapers across all five risks |
 | Remediation and Validation | POA&M process, tracker, retest evidence, and closure validation |
 
 The point is traceability. If I start with one of the five risks, I should be able to follow it into ownership, controls, evidence, assessment results, remediation, and current status without guessing how the pieces connect.

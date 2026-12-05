@@ -6,7 +6,7 @@ This repo started as my graduate cybersecurity capstone, rebuilt around a fictio
 
 ## Snapshot — 2026-11-30
 - Five risk areas: user access, privileged access, segmentation/remote access, logging, recovery.
-- Five representative domain assessments and a supporting configuration/vulnerability review.
+- Five representative domain assessments and a supporting configuration/vulnerability review with a bounded STIG benchmark example.
 - Six corrective actions: three closed, three open and overdue.
 - Proposed Moderate categorization, baseline context, scoped SSP/SAP/SAR and two monitoring periods.
 - One provisional scoped post-treatment risk estimate; no formal acceptance.

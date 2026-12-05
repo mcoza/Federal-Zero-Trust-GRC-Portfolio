@@ -70,3 +70,7 @@ This is a local configuration baseline and fictional advisory, not a real STIG c
 | CHG-105 | 11-20 | POAM-006 | Proposed gateway patch, maintenance pending | Not deployed; no rescan |
 
 Dates in 2026; no actual implementation represented.
+
+## ST-01 — Optional benchmark evidence
+
+Simulated APP-01, domain-joined Windows Server 2022, 2026-10-15: effective domain firewall profile Enabled=True; applied domain GPO firewall state On. This is fictional configuration evidence for the WNFWA-000001 training example only, not a real export or actual DoD requirement for FAS-01. No new risk or remediation item.
