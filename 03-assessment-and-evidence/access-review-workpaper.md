@@ -1,73 +1,29 @@
-# Access Review Workpaper
-
-## Workpaper purpose
-
-This workpaper documents how I tested the scoped R-001 access condition behind the [Access Control Review](access-control-review.md).
+# Access review workpaper
 
 | Field | Value |
 |---|---|
-| Workpaper ID | WP-AC6-001 |
-| Risk | R-001 Excessive user access |
-| Control | AC-6 Least Privilege |
-| Assessment role in scenario | Control Assessor |
-| Assessment method | Examine |
-| Date | 2026-08-25 |
-| Evidence | S-01–04 synthetic |
-| Population | 12 user accounts |
-| Accounts tested | 12 |
-| Coverage | 100% of the available population |
-| Result | Other Than Satisfied for the scoped AC-6 condition |
-| Remediation item | POAM-001 |
+| Workpaper | WP-AC6-001 |
+| Risk / control | R-001 / AC-6 |
+| Date / role | 2026-08-25 / simulated Control Assessor |
+| Method | Examine (SP 800-53A Rev. 5) |
+| Population / tested | 12 / 12 (100% of available dataset) |
+| Conclusion | Other Than Satisfied, scoped condition |
+| Remediation | POAM-001 |
 
-## Objective
+## Objective and procedure
 
-Determine whether the users in the review population have access beyond what their approved roles allow.
+Scoped AC-6 determination question: does access remain within privileges necessary for approved tasks? AC-2 lifecycle and AC-6(7) recurring review are outside this test.
 
-## Scope and criteria
+[Source evidence](source-evidence.md): S-01 approved role matrix, S-02 roster, S-03 permission export, S-04 exception register. All records are synthetic. [Access review CSV](access-review.csv) is the derived worksheet.
 
-The review compares two fields in the access dataset:
+1. Reconcile S-02 and S-03 by account ID; verify 12 unique active accounts and 12 matching export rows.
+2. Join roster roles to S-01; compare approved versus observed permissions.
+3. Check S-04 for active exceptions; expired U-008 exception does not authorize current access.
+4. Pass if observed permissions remain within approved or documented exception scope; record unsupported excess access.
 
-- `Approved Access`: the authorization baseline for the role in this scenario
-- `Observed Access`: the access the account actually has
+All available records tested; no sampling uncertainty within this dataset. No inference to users outside it.
 
-An account passes when observed access stays within the approved access. An account is recorded as an exception when observed access includes an additional capability and no documented exception supports it.
-
-This workpaper evaluates that specific least-privilege condition. It does not extend the conclusion to the full account lifecycle or other controls that would require different evidence.
-
-## Evidence used
-
-[Source evidence](source-evidence.md) provides separate role baseline, roster, permissions export and exception register. Join roster to roles, match permissions by account ID, reconcile 12 unique active users and 12 export rows; expired U-008 exception is not active. The existing CSV is a derived worksheet. Scoped AC-6 determination question: is authorized access necessary for tasks permitted without excess privileges? AC-6(7) recurring review is relevant but not established.
-
-| Evidence | Use in the test |
-|---|---|
-| [Access Review Data](access-review.csv) | Population and account-level approved versus observed access |
-| `Approved Access` field | Role authorization baseline for the scenario |
-| `Observed Access` field | Actual access compared with the approved baseline |
-
-No separate exception is documented for U-005 or U-009 in the scenario evidence.
-
-## Population and sampling decision
-
-The available population contains 12 accounts. Because the population is small, I tested all 12 instead of selecting a sample.
-
-```text
-Population: 12
-Sample:     12
-Coverage:   100%
-```
-
-This removes sampling uncertainty for the dataset being reviewed. It does not make the result representative of users outside that dataset.
-
-## Test procedure
-
-1. Reconcile S-02 and S-03 by account ID and confirm 12 matched unique accounts; join role baseline S-01; check S-04 exceptions.
-2. For each account, identify the role and approved access.
-3. Compare `Observed Access` with `Approved Access`.
-4. Record a pass when observed access stays within the approved baseline.
-5. Record an exception when observed access contains an additional capability without documented support.
-6. Summarize the result and send confirmed exceptions into remediation.
-
-## Account-level testing
+## Account-level results
 
 | Account | Role | Approved access | Observed access | Result |
 |---|---|---|---|---|
@@ -84,44 +40,8 @@ This removes sampling uncertainty for the dataset being reviewed. It does not ma
 | U-011 | Remote Support | Work help desk tickets; Connect to systems remotely | Work help desk tickets; Connect to systems remotely | Pass |
 | U-012 | Application Analyst | Use business applications | Use business applications | Pass |
 
-## Exception detail
+## Conclusion and follow-up
 
-### A-01: U-005
+10 pass; 2 exceptions. A-01 U-005 can edit payroll records; A-02 U-009 can administer servers. Neither privilege is authorized by the scenario baseline or active exception register. Least privilege was not consistently applied across the reviewed population.
 
-The Finance Analyst role is approved to view finance reports. The observed access also allows the account to edit payroll records.
-
-**Assessment result:** Exception
-
-### A-02: U-009
-
-The Support Analyst role is approved to work help desk tickets. The observed access also allows the account to administer servers.
-
-**Assessment result:** Exception
-
-## Workpaper conclusion
-
-| Result | Count |
-|---|---:|
-| Accounts tested | 12 |
-| Pass | 10 |
-| Exceptions | 2 |
-
-**Assessment conclusion: Other Than Satisfied for the scoped AC-6 condition.**
-
-The two exceptions are sufficient to show that least privilege was not applied consistently across this review population.
-
-## Remediation and retest trace
-
-```text
-WP-AC6-001
-→ A-01 and A-02
-→ POAM-001
-→ access removed
-→ ../04-remediation-and-validation/access-retest.csv
-→ scoped retest Satisfied
-→ POAM-001 Closed
-```
-
-The remediation result is documented in [Remediation Validation](../04-remediation-and-validation/remediation-validation.md). The successful retest closes the two exceptions, while the broader R-001 risk remains open pending enough evidence to judge the wider access-review process.
-
-Reference: NIST SP 800-53A Rev. 5, *Assessing Security and Privacy Controls in Information Systems and Organizations*.
+WP-AC6-001 → A-01/A-02 → POAM-001 → corrected permissions → [retest](../04-remediation-and-validation/access-retest.csv) → [validation](../04-remediation-and-validation/remediation-validation.md). Closure is limited to the two exceptions; broader R-001 remains open pending recurring evidence.

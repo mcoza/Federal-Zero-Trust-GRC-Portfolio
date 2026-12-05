@@ -1,14 +1,6 @@
-# Risk Scoring
+# Risk scoring
 
-## How I score the risks
-
-I use a simple 5x5 likelihood and impact model so I can rank the five risks consistently.
-
-**Formula:** `Initial Risk Score = Likelihood × Impact`
-
-The score helps me compare priorities. It is not a statistical prediction.
-
-The number matters less than the reasoning behind it, so every risk in the register includes a short explanation for both likelihood and impact.
+Initial score = likelihood × impact (1–5). Scores reflect scenario conditions and existing safeguards as of 2026-08-25, not inherent risk with no controls. This prioritization model is not statistical or FIPS 199 categorization.
 
 ## Likelihood
 
@@ -40,20 +32,8 @@ The number matters less than the reasoning behind it, so every risk in the regis
 
 These rating bands are defined for this project. They are not NIST-required thresholds. I use them consistently so the five risks can be compared the same way.
 
-## The two questions I use
+## Rationale and residual risk
 
-1. **Likelihood:** Given the weakness and the threat path, how likely is the risk event?
-2. **Impact:** If it happens, how bad could the security, operational, recovery, or compliance impact be?
+Evaluate the threat path, weakness, existing safeguards and potential confidentiality, integrity, availability and mission impact. R-005 impact 4 assumes an administrative workload and one-business-day outage tolerance.
 
-The score helps sort the risks. The rationale explains why the score makes sense.
-
-## Initial risk interpretation
-
-Initial scores represent current-at-baseline conditions as of 2026-08-25, not inherent risk without safeguards. Consider confidentiality, integrity, availability and mission separately; this model is not FIPS 199. R-005 impact 4 assumes a one-business-day administrative outage tolerance, not that availability matters less.
-
-## Residual risk
-
-I would only rescore a risk after there is evidence that the treatment actually changed the condition. A planned fix or the closure of one narrow finding is not enough by itself to assign residual risk.
-
-
-Provisional scoped R-005 post-treatment estimate: likelihood 2 × impact 4 = 8 (Low) based on PAY-01 restore 2026-11-12. This is an analyst judgment limited to payroll recovery, not measured probability or broader assurance. All risks remain open; other residual estimates undetermined. No risk acceptance.
+Reassess only when treatment evidence supports a change. PAY-01 restore on 2026-11-12 supports a provisional R-005 estimate of likelihood 2 × impact 4 = 8 (Low), limited to payroll recovery. Broader recovery remains unverified; all risks remain open, other estimates undetermined and no formal acceptance recorded. See [register](risk-register.csv).

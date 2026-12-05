@@ -1,33 +1,39 @@
 # Federal Zero Trust GRC Portfolio
 
-**Federal RMF support · Risk assessment · Control testing · Evidence review · Remediation**
+**Federal RMF · Risk analysis · Control assessment · Remediation**
 
-This repo started as my graduate cybersecurity capstone, rebuilt around a fictional civilian federal administrative system (FAS-01). The five risks remain the organizing principle. All records are synthetic; no live scans, tests, actual agency assessment, full baseline compliance or production authorization is claimed.
+Originally a graduate cybersecurity capstone, this case study models a fictional civilian federal administrative system (FAS-01). It follows five risks through the RMF lifecycle using NIST SP 800-53 Rev. 5.
 
-## Snapshot — 2026-11-30
-- Five risk areas: user access, privileged access, segmentation/remote access, logging, recovery.
-- Five representative domain assessments and a supporting configuration/vulnerability review with a bounded STIG benchmark example.
-- Six corrective actions: three closed, three open and overdue.
-- Proposed Moderate categorization, baseline context, scoped SSP/SAP/SAR and two monitoring periods.
-- One provisional scoped post-treatment risk estimate; no formal acceptance.
+All evidence is synthetic. This is a scoped exercise, not a production assessment or ATO.
 
-## Five-minute reviewer path
-1. [Executive Risk View](02-risk-and-controls/executive-risk-view.md)
-2. [System Categorization](01-context-and-governance/system-categorization.md) and [Baseline Selection](02-risk-and-controls/baseline-selection.md)
-3. [Assessment Report](05-authorization/assessment-report.md) — results across all risk areas
-4. [Source Evidence](03-assessment-and-evidence/source-evidence.md) and [Domain Workpapers](03-assessment-and-evidence/domain-assessments.md)
-5. [POA&M](04-remediation-and-validation/remediation-tracker.csv) and [Monitoring](06-continuous-monitoring/monitoring.md)
+## At a glance — 2026-11-30
 
-## Explore
-| Area | Artifacts |
+| Coverage | Results |
 |---|---|
-| Context and governance | [Overview](01-context-and-governance/project-overview.md), [Context](01-context-and-governance/system-context.md), [Categorization](01-context-and-governance/system-categorization.md), [Policy](01-context-and-governance/security-policy.md), [RACI](01-context-and-governance/responsibility-matrix.md) |
-| Risk and controls | [Register](02-risk-and-controls/risk-register.csv), [Scoring](02-risk-and-controls/risk-scoring.md), [Analyst summary](02-risk-and-controls/risk-summary.md), [Executive view](02-risk-and-controls/executive-risk-view.md), [Mapping](02-risk-and-controls/control-mapping.csv), [Notes](02-risk-and-controls/control-mapping-notes.md), [Baseline](02-risk-and-controls/baseline-selection.md) |
-| Assessment and evidence | [Evidence plan](03-assessment-and-evidence/evidence-review.csv), [Source evidence](03-assessment-and-evidence/source-evidence.md), [Access review](03-assessment-and-evidence/access-control-review.md), [Access workpaper](03-assessment-and-evidence/access-review-workpaper.md), [Derived worksheet](03-assessment-and-evidence/access-review.csv), [Other domains and technical review](03-assessment-and-evidence/domain-assessments.md) |
-| Remediation | [Process](04-remediation-and-validation/remediation-process.md), [Tracker](04-remediation-and-validation/remediation-tracker.csv), [Retest](04-remediation-and-validation/access-retest.csv), [Validation](04-remediation-and-validation/remediation-validation.md) |
-| Authorization support | [SSP](05-authorization/system-security-plan.md), [SAP](05-authorization/assessment-plan.md), [SAR and readiness](05-authorization/assessment-report.md) |
-| Monitoring | [Plan and results](06-continuous-monitoring/monitoring.md) |
+| Five risk domains | User access, privileged access, segmentation, logging, recovery |
+| Assessment | Five domain assessments; configuration/vulnerability review and bounded STIG example |
+| Corrective actions | 6 tracked · 3 closed · 3 open/overdue |
+| RMF | Proposed Moderate categorization, baseline, SSP, SAP, SAR |
+| Monitoring | Two reporting periods; one provisional scoped risk reassessment |
 
-System context → categorization → baseline/selected controls → risk/implementation → evidence → assessment → finding → remediation → retest → reporting → authorization readiness → monitoring. Closed findings do not close broader risk or establish full control satisfaction. AO retains formal acceptance/authorization authority.
+## Reviewer path
+
+1. [Executive risk view](02-risk-and-controls/executive-risk-view.md) — priorities and status.
+2. [Assessment report](05-authorization/assessment-report.md) — findings and authorization readiness.
+3. [Domain workpapers](03-assessment-and-evidence/domain-assessments.md) and [source evidence](03-assessment-and-evidence/source-evidence.md) — how conclusions were reached.
+4. [Remediation tracker](04-remediation-and-validation/remediation-tracker.csv) — ownership, closure and overdue items.
+
+## Repository map
+
+| Area | Supporting artifacts |
+|---|---|
+| [01 Governance](01-context-and-governance/) | [Overview](01-context-and-governance/project-overview.md), [system context](01-context-and-governance/system-context.md), [categorization](01-context-and-governance/system-categorization.md), [policy](01-context-and-governance/security-policy.md), [RACI](01-context-and-governance/responsibility-matrix.md) |
+| [02 Risk and controls](02-risk-and-controls/) | [Register](02-risk-and-controls/risk-register.csv), [scoring](02-risk-and-controls/risk-scoring.md), [analysis](02-risk-and-controls/risk-summary.md), [mapping](02-risk-and-controls/control-mapping.csv), [mapping notes](02-risk-and-controls/control-mapping-notes.md), [baseline](02-risk-and-controls/baseline-selection.md) |
+| [03 Assessment](03-assessment-and-evidence/) | [Evidence plan](03-assessment-and-evidence/evidence-review.csv), [access review](03-assessment-and-evidence/access-control-review.md), [access workpaper](03-assessment-and-evidence/access-review-workpaper.md), [derived worksheet](03-assessment-and-evidence/access-review.csv) |
+| [04 Remediation](04-remediation-and-validation/) | [Process](04-remediation-and-validation/remediation-process.md), [retest](04-remediation-and-validation/access-retest.csv), [validation](04-remediation-and-validation/remediation-validation.md) |
+| [05 Authorization](05-authorization/) | [SSP](05-authorization/system-security-plan.md), [SAP](05-authorization/assessment-plan.md), [SAR](05-authorization/assessment-report.md) |
+| [06 Monitoring](06-continuous-monitoring/) | [Plan and results](06-continuous-monitoring/monitoring.md) |
+
+System context → categorization → controls → evidence → assessment → remediation → authorization readiness → monitoring.
 
 References: [SP 800-37](https://csrc.nist.gov/pubs/sp/800/37/r2/final), [FIPS 199](https://csrc.nist.gov/pubs/fips/199/final), [SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/final), [SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final), [SP 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final), SP 1308, SP 800-207 and CISA Zero Trust Maturity Model.

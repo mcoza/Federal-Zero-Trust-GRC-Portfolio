@@ -1,100 +1,37 @@
-# Security Policy
+# Security policy
 
-## Document control
-
-| Field | Value |
+| Document control | Value |
 |---|---|
-| Document | Security Policy |
-| Project | Federal Zero Trust GRC Portfolio |
+| Project | FAS-01 |
 | Author | Mark C. |
 | Version | 1.1 |
-| Policy Owner | System Security Officer (SSO) |
-| Approval Authority | System Owner |
-| Effective Date | 2026-08-25 |
-| Review Cycle | Annual or after major system change |
-
-## Purpose
-
-This policy defines security requirements for user access, privileged access, network segmentation, remote access, logging and monitoring, backup validation, and exceptions.
+| Policy owner | System Security Officer (SSO) |
+| Approval authority | System Owner |
+| Effective date | 2026-08-25 |
+| Review cycle | Annual or after major system change |
 
 ## Scope
 
-This policy applies to the fictional federal environment used in this project, including internal users, privileged users, remote access users, business applications, application servers, file shares, administrative systems, network infrastructure, SIEM/logging systems, backup systems, and DMZ systems.
+Fictional federal system: internal, privileged and remote users; business apps, servers, file shares, admin systems, network infrastructure, SIEM, backup and DMZ.
 
-## Roles and responsibilities
+## Requirements
 
-| Role / Team | Responsibility |
-|---|---|
-| Authorizing Official (AO) | Makes formal system authorization and system-level risk acceptance decisions |
-| System Owner | Serves as Risk Owner for the five system-level risks and is accountable for treatment, system requirements, and system-specific policy |
-| System Security Officer (SSO) | Maintains the operational security posture and coordinates the risk register, control mapping, evidence, exceptions, and POA&M tracking |
-| Control Assessor | Assesses selected controls and validates remediation or retests with the degree of independence required by the organization |
-| IAM Team | Manages user access, access reviews, and account changes |
-| Security / IAM Team | Manages privileged access requirements and MFA |
-| Network Team | Manages segmentation, firewall and ACL rules, and approved remote access paths |
-| SOC Team | Manages required security logging, monitoring, and review activity |
-| SysAdmin Team | Manages backup jobs and restore testing |
+| Area | Policy requirement | Responsible team |
+|---|---|---|
+| User access | Documented role requirements; least privilege; review quarterly and after significant role changes; remove unnecessary access | IAM |
+| Privileged access | Separate privileged/standard accounts where applicable; MFA; monitor privileged activity through logging/SIEM; quarterly reviews | Security / IAM |
+| Segmentation | Define user, server, admin, remote access, DMZ, logging and backup zones where applicable; deny inter-zone traffic by default; approve necessary flows with owner and logging where feasible | Network |
+| Remote access | Approved authentication, authorized users and only required reachability | Security / Network |
+| Logging | Log authentication, privileged activity, firewall, endpoint and admin events when technically feasible; monthly documented SIEM or other review | SOC |
+| Recovery | Monitor backups; test restoration quarterly; retain results | SysAdmin |
+| Configuration and vulnerabilities | Review configuration after changes and vulnerability findings monthly; confirmed high findings addressed within 30 days or approved exception | Network / SSO |
 
-The detailed responsibility split is documented in the [Responsibility Matrix](responsibility-matrix.md).
+These frequencies and thresholds are scenario-specific, not universal federal requirements.
 
-## Policy requirements
+## Exceptions and oversight
 
-### Role-based access
+Document business justification, affected requirement, System Owner approval, compensating control where applicable, review and expiration dates. Elevate formal residual-risk acceptance to the AO.
 
-Access to systems and data must be based on documented job role requirements. Users must be granted only the access needed for approved business functions.
+The SSO maintains policy, evidence, findings and remediation. System Owner remains accountable; Control Assessor evaluates evidence and validates corrections with required independence. See [RACI](responsibility-matrix.md).
 
-### Access reviews
-
-User and privileged access must be reviewed quarterly and after significant role changes. Access that is no longer required must be removed or modified.
-
-### Privileged access
-
-Privileged accounts must be separated from standard user accounts where applicable. Privileged access must require multi-factor authentication and must be monitored through available logging and SIEM capabilities.
-
-### Network segmentation
-
-The internal network must be separated into defined zones where applicable, including user, server, administrative, remote access, DMZ, logging, and backup zones.
-
-### Inter-zone traffic
-
-Traffic between network zones must be denied by default and allowed only when there is a documented business requirement, an approved owner, and a logging requirement where feasible.
-
-### Remote access
-
-Remote access must use approved authentication methods, be limited to authorized users, and provide only the network reachability needed for the approved purpose.
-
-### Logging and monitoring
-
-Authentication events, privileged activity, firewall activity, endpoint events, and administrative actions must be logged when technically feasible. Required log sources must be reviewed monthly through the SIEM or another documented monitoring process.
-
-### Backup and restore validation
-
-Backups must be monitored and restore procedures must be tested quarterly. Restore test results must be documented and retained as evidence.
-
-## Exceptions
-
-Exceptions must include:
-
-- business justification
-- affected requirement
-- System Owner approval
-- compensating control, when applicable
-- review date
-- expiration date, when applicable
-
-An exception that requires formal acceptance of system-level residual risk must be elevated to the Authorizing Official.
-
-## Evidence
-
-Evidence may include user access reports, role matrices, access approval records, privileged access reports, MFA configuration evidence, firewall and VPN rules, network diagrams, SIEM log source lists, alert examples, backup logs, restore test reports, and change approval records.
-
-## Compliance and review
-
-The SSO tracks findings, remediation, and evidence status. The System Owner remains accountable for the system-level risks and treatment decisions. Where assessment or retesting is required, the Control Assessor reviews the evidence and documents the assessment conclusion.
-
-This policy should be reviewed annually or after major changes to identity systems, network architecture, remote access methods, logging coverage, or backup and recovery processes.
-
-
-## Configuration and vulnerability review
-
-Review configurations after change and vulnerability findings monthly. Confirmed high findings should be addressed within 30 days or documented approved exception; scenario-specific requirements.
+Evidence types and schedules: [evidence plan](../03-assessment-and-evidence/evidence-review.csv). Review policy annually or after major identity, network, remote access, logging or recovery changes.
