@@ -1,6 +1,6 @@
 # System categorization and boundary
 
-FAS-01 — Federal Administrative Services | Scenario draft, 2026-08-25
+Draft categorization for Federal Administrative Services (FAS-01), August 25, 2026.
 
 Fictional civilian, unclassified, non-national-security payroll, personnel and administrative system. Boundary: local business apps, user/admin/server zones, data resources, VPN gateway, DMZ, firewall, logging connectors and backup components. Enterprise identity, central SIEM and facility security are assumed external shared services; local configurations remain in scope. Inheritance is proposed, not verified. See [logical context](system-context.md).
 

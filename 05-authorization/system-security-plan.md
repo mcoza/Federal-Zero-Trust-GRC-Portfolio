@@ -1,6 +1,6 @@
 # System security plan — scoped excerpt
 
-FAS-01 | Draft 2026-11-30 | No approval
+Draft system security plan for FAS-01, November 30, 2026. Not approved.
 
 System Owner accountable; SSO maintains; technical owners implement; assessor assesses; AO authorizes. [Boundary and categorization](../01-context-and-governance/system-categorization.md), [baseline](../02-risk-and-controls/baseline-selection.md), [policy](../01-context-and-governance/security-policy.md), [RACI](../01-context-and-governance/responsibility-matrix.md).
 

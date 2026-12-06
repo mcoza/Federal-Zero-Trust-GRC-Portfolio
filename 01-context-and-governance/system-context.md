@@ -1,6 +1,6 @@
 # System context
 
-FAS-01 | Logical relationships and trust boundaries relevant to the five risks; not a device-level topology.
+This view shows the logical relationships and trust boundaries in FAS-01 relevant to the five risks, rather than a device-level topology.
 
 ```text
                          +----------------------+

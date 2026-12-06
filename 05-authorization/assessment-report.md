@@ -1,6 +1,6 @@
 # Security assessment report — scoped exercise
 
-FAS-01 | 2026-11-30 | Synthetic evidence
+FAS-01 assessment report as of November 30, 2026, based on synthetic evidence.
 
 [SAP](assessment-plan.md), [source records](../03-assessment-and-evidence/source-evidence.md).
 

@@ -1,6 +1,6 @@
 # Continuous monitoring plan and results
 
-FAS-01 | CA-7 | SSO coordinates, System Owner accountable. Scenario parameters, not universal federal mandates. Supplement [evidence plan](../03-assessment-and-evidence/evidence-review.csv).
+For FAS-01 under CA-7, the SSO coordinates monitoring and the System Owner is accountable. Scenario parameters, not universal federal mandates. Supplement [evidence plan](../03-assessment-and-evidence/evidence-review.csv).
 
 | Area | Frequency | Evidence/trigger | Owner |
 |---|---|---|---|

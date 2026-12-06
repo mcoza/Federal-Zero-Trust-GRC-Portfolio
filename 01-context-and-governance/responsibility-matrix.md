@@ -1,6 +1,6 @@
 # Responsibility matrix (RACI)
 
-R = Responsible · A = Accountable · C = Consulted · I = Informed · A/R = both.
+R = Responsible, A = Accountable, C = Consulted, I = Informed, A/R = both.
 
 System Owner = Risk Owner; technical team = Risk Action Owner and default Remediation Owner unless reassigned. SSO coordinates governance; Control Assessor owns assessment/retest conclusions. AO retains formal authorization and system-level risk acceptance.
 
