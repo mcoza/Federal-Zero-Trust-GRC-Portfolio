@@ -6,6 +6,14 @@ Originally a graduate cybersecurity capstone, this case study models a fictional
 
 All evidence is synthetic. This is a scoped exercise, not a production assessment or ATO.
 
+## Project approach
+
+**Problem:** A federal system can have documented controls and corrective actions without sufficient evidence to support authorization or establish that mission risk is managed.
+
+**Approach:** I start with mission impact and the system boundary, select a proposed baseline, then trace representative risks through control requirements, evidence, findings and retests. I keep authorization decisions separate from technical corrections.
+
+[Analyst reasoning](analyst-reasoning.md) explains the key decisions, alternatives and evidence limits behind this case study.
+
 ## At a glance — 2026-11-30
 
 | Coverage | Results |
