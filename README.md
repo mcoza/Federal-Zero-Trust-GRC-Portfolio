@@ -23,8 +23,8 @@ A [2024 audit in New South Wales, Australia](https://www.audit.nsw.gov.au/sites/
 | Coverage | Results |
 |---|---|
 | Five risk domains | User access, privileged access, segmentation, logging, recovery |
-| Assessment | Five domain assessments; configuration/vulnerability review and bounded STIG example |
-| Corrective actions | 6 tracked · 3 closed · 3 open/overdue |
+| Assessment | Five domain assessments, configuration and vulnerability review, and one STIG example outside the civilian baseline |
+| Corrective actions | 6 tracked: 3 closed, 3 open or overdue |
 | RMF | Proposed Moderate categorization, baseline, SSP, SAP, SAR |
 | Monitoring | Two reporting periods; one provisional scoped risk reassessment |
 

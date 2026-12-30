@@ -2,7 +2,7 @@
 
 Portfolio decision notes for FAS-01, based on synthetic records through November 30, 2026.
 
-**Problem to solve:** Give the System Owner and Authorizing Official a defensible view of security risk, not just a list of controls or completed tasks. These notes explain the reasoning modeled in the case study; the linked artifacts contain the underlying evidence and procedures.
+**Purpose:** Give the System Owner and Authorizing Official a defensible view of security risk, not just a list of controls or completed tasks. This page explains the decisions behind the case study and links to the supporting evidence and procedures.
 
 ## 1. Establish the mission before selecting controls
 

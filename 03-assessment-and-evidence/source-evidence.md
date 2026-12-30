@@ -71,6 +71,6 @@ This is a local configuration baseline and fictional advisory, not a real STIG c
 
 Dates in 2026; no actual implementation represented.
 
-## ST-01 — Optional benchmark evidence
+## ST-01 — STIG example evidence
 
-Simulated APP-01, domain-joined Windows Server 2022, 2026-10-15: effective domain firewall profile Enabled=True; applied domain GPO firewall state On. This is fictional configuration evidence for the WNFWA-000001 training example only, not a real export or actual DoD requirement for FAS-01. No new risk or remediation item.
+Simulated APP-01, domain-joined Windows Server 2022, 2026-10-15: effective domain firewall profile Enabled=True; applied domain GPO firewall state On. This synthetic record supports only the WNFWA-000001 example. It is not an actual configuration export or a DoD requirement for FAS-01. No new risk or remediation item.
