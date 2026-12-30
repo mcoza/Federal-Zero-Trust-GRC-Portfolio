@@ -2,58 +2,21 @@
 
 This view shows the logical relationships and trust boundaries in FAS-01 relevant to the five risks, rather than a device-level topology.
 
-```text
-                         +----------------------+
-                         |     Remote Users     |
-                         +----------+-----------+
-                                    |
-                                    v
-                         +----------------------+
-                         | Remote Access / VPN  |
-                         +----------+-----------+
-                                    |
-                                    v
-+----------------+       +----------------------+       +----------------+
-| Internal Users | ----> |      User Zone       | ----> | Business Apps  |
-+----------------+       +----------+-----------+       +--------+-------+
-                                   |                             |
-                                   |                             v
-                                   |                    +----------------+
-                                   +------------------> | App Servers    |
-                                                        +--------+-------+
-                                                                 |
-                                                                 v
-                                                        +----------------+
-                                                        | File / Data    |
-                                                        | Resources      |
-                                                        +----------------+
-
-+----------------------+          privileged management paths
-| Privileged Admins    | ----------------------------------------------+
-+----------+-----------+                                               |
-           |                                                           v
-           v                                                  +----------------+
-+----------------------+                                      | Internal       |
-| Administrative Zone  | -----------------------------------> | Systems        |
-+----------------------+                                      +----------------+
-
-Critical systems and security devices
-            |
-            +---------------------> +----------------------+
-                                    | SIEM / Logging       |
-                                    +----------------------+
-
-Critical systems and data
-            |
-            +---------------------> +----------------------+
-                                    | Backup / Recovery    |
-                                    +----------------------+
-
-External-facing services
-            |
-            +---------------------> +----------------------+
-                                    | DMZ                  |
-                                    +----------------------+
+```mermaid
+flowchart TD
+    Remote["Remote users"] --> VPN["Remote access / VPN"]
+    VPN --> UserZone["User zone"]
+    Internal["Internal users"] --> UserZone
+    UserZone --> Apps["Business applications"]
+    UserZone --> Servers["Application servers"]
+    Apps --> Servers
+    Servers --> Data["File / data resources"]
+    Admins["Privileged administrators"] --> AdminZone["Administrative zone"]
+    Admins --> Systems["Internal systems"]
+    AdminZone --> Systems
+    Critical["Critical systems and security devices"] --> SIEM["SIEM / logging"]
+    Protected["Critical systems and data"] --> Backup["Backup / recovery"]
+    External["External-facing services"] --> DMZ["DMZ"]
 ```
 
 ## Risks and architecture
