@@ -1,6 +1,6 @@
 # Analyst Risk Summary
 
-FAS-01 | 2026-11-30 | Fictional
+Fictional FAS-01 scenario as of November 30, 2026.
 
 Initial R-001/002/003 score 20: excess access and boundary weaknesses expand compromise impact. R-004 scores 15: missing events delay detection. R-005 scores 12: recovery uncertainty disrupts administrative operations; impact 4 reflects mission assumptions, not lesser importance of availability. See [risk scoring](risk-scoring.md) and [register](risk-register.csv).
 

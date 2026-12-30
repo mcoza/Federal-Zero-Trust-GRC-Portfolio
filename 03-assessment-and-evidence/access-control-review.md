@@ -1,6 +1,6 @@
 # Access control review
 
-R-001 | AC-6 | 2026-08-25 | Examine method (SP 800-53A Rev. 5)
+Assessment of R-001 against AC-6 on August 25, 2026, using the Examine method (SP 800-53A Rev. 5).
 
 **Objective:** determine whether scoped users have privileges beyond approved roles. All 12 accounts in the available population were reviewed. AC-2 account lifecycle and AC-6(7) recurring review are not fully assessed.
 

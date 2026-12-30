@@ -1,6 +1,6 @@
 # Federal Zero Trust GRC Portfolio
 
-**Federal RMF · Risk analysis · Control assessment · Remediation**
+**Federal RMF, risk analysis, control assessment and remediation**
 
 Originally a graduate cybersecurity capstone, this case study models a fictional civilian federal administrative system (FAS-01). It follows five risks through the RMF lifecycle using NIST SP 800-53 Rev. 5.
 

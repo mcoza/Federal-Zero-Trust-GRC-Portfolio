@@ -1,6 +1,6 @@
 # Representative assessments across the risk domains
 
-FAS-01 | 2026-08-25 to 2026-11-12 | Simulated assessor. [Source evidence](source-evidence.md) and [SAP](../05-authorization/assessment-plan.md) identify criteria and objects. Examine is the method; no live tests or interviews. Questions paraphrase selected SP 800-53A objectives, not full determination statements.
+Simulated assessment of FAS-01 from August 25 to November 12, 2026. [Source evidence](source-evidence.md) and [SAP](../05-authorization/assessment-plan.md) identify criteria and objects. Examine is the method; no live tests or interviews. Questions paraphrase selected SP 800-53A objectives, not full determination statements.
 
 ## WP-IA-001 — Privileged access (R-002)
 IA-2(1): MFA implemented for privileged accounts; AC-2: approval and review according to criteria. Compare Q-01/02 with OB-01–05; all three named accounts, 09-10.

@@ -1,6 +1,6 @@
 # Executive Risk View
 
-FAS-01 | 2026-11-30 | Fictional
+Fictional FAS-01 scenario as of November 30, 2026.
 
 Five risks: four High and one Moderate at baseline. Six corrective actions: three closed, three open/overdue. No authorization or formal risk acceptance.
 

@@ -1,6 +1,6 @@
 # Security assessment plan — scoped exercise
 
-FAS-01 | Plan date 2026-08-25 | Window 08-25–11-12 | Simulated, no actual approval
+Simulated FAS-01 assessment plan dated August 25, 2026, covering August 25 through November 12. No actual approval.
 
 Assess representative conditions in all five risks using [source evidence](../03-assessment-and-evidence/source-evidence.md). Assessor separate from implementer in scenario only. Examine records and simulated test outputs; no live test/interview.
 

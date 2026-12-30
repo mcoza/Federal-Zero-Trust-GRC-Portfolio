@@ -1,6 +1,6 @@
 # Baseline selection and tailoring
 
-FAS-01 | Proposed scenario baseline, 2026-08-25
+Proposed baseline for FAS-01, August 25, 2026.
 
 [Categorization](../01-context-and-governance/system-categorization.md) supports the SP 800-53B Moderate baseline. Evaluate the privacy baseline with the privacy official; apply agency overlays, parameters and approved tailoring. The [control mapping](control-mapping.csv) represents a risk-driven assessment subset, not a complete baseline. Untested controls are not waived.
 

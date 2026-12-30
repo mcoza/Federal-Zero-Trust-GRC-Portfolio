@@ -1,10 +1,10 @@
 # Remediation validation
 
-FAS-01 | Reporting cutoff 2026-11-30 | Synthetic evidence
+Validation of synthetic evidence for FAS-01 through November 30, 2026.
 
 ## POAM-001 — access retest
 
-R-001 / AC-6 | 2026-09-08 | Examine | CHG-101
+R-001 and AC-6 retest on September 8, 2026, using Examine (CHG-101).
 
 Compare corrected access to original exceptions, approved roles and exception register. See [workpaper](../03-assessment-and-evidence/access-review-workpaper.md), [source evidence](../03-assessment-and-evidence/source-evidence.md) and [retest CSV](access-retest.csv).
 
