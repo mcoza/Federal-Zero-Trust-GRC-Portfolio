@@ -4,7 +4,7 @@
 
 Originally a graduate cybersecurity capstone, this case study models a fictional civilian federal administrative system (FAS-01). It follows five risks through the RMF lifecycle using NIST SP 800-53 Rev. 5.
 
-All evidence is synthetic. This is a scoped exercise, not a production assessment or ATO.
+All FAS-01 assessment records are synthetic. This is a scoped exercise, not a production assessment or ATO.
 
 ## Project approach
 
@@ -13,6 +13,10 @@ All evidence is synthetic. This is a scoped exercise, not a production assessmen
 **Approach:** I start with mission impact and the system boundary, select a proposed baseline, then trace representative risks through control requirements, evidence, findings and retests. I keep authorization decisions separate from technical corrections.
 
 [Analyst reasoning](analyst-reasoning.md) explains the key decisions, alternatives and evidence limits behind this case study.
+
+### Why I tested payroll access
+
+A [2024 audit in New South Wales, Australia](https://www.audit.nsw.gov.au/sites/default/files/documents/Final%20report%20-%20Internal%20controls%20and%20governance%202024.pdf#page=40 "Audit Office of New South Wales, Internal controls and governance 2024, p. 35") found gaps in access reviews at 8 of 26 agencies (31%). Some reviewers confirmed that accounts were valid without checking what users could do. I modeled a [finance analyst who could edit payroll](03-assessment-and-evidence/access-review-workpaper.md) despite needing only to view reports. I rated [excess access (R-001)](02-risk-and-controls/risk-register.csv) **Likely (4/5)** because reviewers in FAS-01 don’t consistently check permissions against job duties.
 
 ## At a glance — 2026-11-30
 
